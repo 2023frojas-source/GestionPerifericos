@@ -1,0 +1,132 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    color: #007FFF;
+}
+
+#IniciarSesion{
+	max-width: 400px;
+	width: 90%;
+	margin: 100px auto;
+	padding: 30px;
+	background: white;
+	border-radius: 10px;
+	box-shadow: 0 3px 15px #00000020;
+	text-align: center;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background: white;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.seccion {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.oculto {
+    display: none;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+form {
+    max-width: 600px;
+}
+
+.buscador {
+    display: flex;
+    gap: 10px;
+}
+
+.buscador input {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #1e3a8a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+#resultado {
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .buscador {
+        flex-direction: column;
+    }
+
+    nav button {
+        width: 100%;
+    }
+}
+.oculto {
+    display: none;
+}

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: gestion-perifericos
+    runtime: docker
+    plan: free
+    rootDir: GestionPerifericos/GestionPerifericos
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: DATABASE_USERNAME
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false

@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de periféricos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<!--INICIAR SESIÓN-->
+	<section id = "IniciarSesion">
+		<h1>Iniciar Sesion</h1>
+		<form id = "formIniciarSesion">
+			<input id = "NombreUsuario" type = "text" placeholder = "Nombre de usuario" required> 
+			<input id = "password" type = "password" placeholder = "contraseña" required>
+			<button type=submit>Entrar</button>	
+		</form>
+		<p id="mensajeLogin"></p>
+	</section>
+	<div id = "aplicacion" class = "oculto">
+   
+		<header>
+		        <h1>GESTIÓN DE PERIFÉRICOS</h1>
+		        <p>Saber qué USB va con cada teclado y ratón</p>
+		    </header>
+
+		    <nav>
+		        <button onclick="mostrarSeccion('buscar')">Buscar USB</button>
+		        <button onclick="mostrarSeccion('teclados')">Añadir teclado</button>
+		        <button onclick="mostrarSeccion('ratones')">Añadir ratón</button>
+		        <button onclick="mostrarSeccion('usb')">Añadir USB</button>
+		        <button onclick="mostrarSeccion('inventario')">Inventario</button>
+		    </nav>
+
+		    <main>
+
+		        <!-- BUSCAR USB -->
+
+		        <section id="buscar" class="seccion">
+
+		            <h2>Buscar USB</h2>
+
+		            <div class="buscador">
+
+		                <input id="buscarId" placeholder="Introduce el ID del USB">
+
+		                <button onclick="buscarUsb()">Buscar</button>
+
+		            </div>
+
+		            <div id="resultado"></div>
+
+		        </section>
+
+
+		        <!-- AÑADIR TECLADO -->
+
+		        <section id="teclados" class="seccion oculto">
+
+		            <h2>Registrar teclado</h2>
+
+		            <form id="formTeclado">
+
+		                <input id="tecladoId" placeholder="ID del teclado" required>
+
+		                <input id="tecladoMarca" placeholder="Marca" required>
+
+		                <input id="tecladoModelo" placeholder="Modelo" required>
+
+		                <button type="submit">Guardar teclado</button>
+
+		            </form>
+
+		            <p id="mensajeTeclado"></p>
+
+		        </section>
+
+
+		        <!-- AÑADIR RATÓN -->
+
+		        <section id="ratones" class="seccion oculto">
+
+		            <h2>Registrar ratón</h2>
+
+		            <form id="formRaton">
+
+		                <input id="ratonId" placeholder="ID del ratón" required>
+
+		                <input id="ratonMarca" placeholder="Marca" required>
+
+		                <input id="ratonModelo" placeholder="Modelo" required>
+
+		                <button type="submit">Guardar ratón</button>
+
+		            </form>
+
+		            <p id="mensajeRaton"></p>
+
+		        </section>
+
+
+		        <!-- REGISTRAR USB -->
+
+		        <section id="usb" class="seccion oculto">
+
+		            <h2>Registrar USB</h2>
+
+		            <form id="formUsb">
+
+		                <input id="usbId" placeholder="ID del USB" required>
+
+		                <input id="usbTeclado" placeholder="ID del teclado" required>
+
+		                <input id="usbRaton" placeholder="ID del ratón" required>
+
+		                <input id="usbPosicion"
+		                       type="number"
+		                       placeholder="Posición del USB"
+		                       required>
+
+		                <button type="submit">Añadir USB</button>
+
+		            </form>
+
+		            <p id="mensajeUsb"></p>
+
+		        </section>
+
+
+		        <!-- INVENTARIO -->
+
+		        <section id="inventario" class="seccion oculto">
+
+		            <h2>Inventario de USB</h2>
+
+		            <button onclick="cargarInventario()">
+		                Actualizar inventario
+		            </button>
+
+		            <div class="tabla-contenedor">
+
+		                <table>
+
+		                    <thead>
+
+		                        <tr>
+		                            <th>USB</th>
+		                            <th>Teclado</th>
+		                            <th>Ratón</th>
+		                            <th>Posición</th>
+		                            <th>Mesa</th>
+		                            <th>Orientación</th>
+		                        </tr>
+
+		                    </thead>
+
+		                    <tbody id="tablaInventario"></tbody>
+
+		                </table>
+
+		            </div>
+
+		        </section>
+
+		    </main>
+
+		    <script src="script.js"></script>
+		
+		</div>
+		
+	</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
